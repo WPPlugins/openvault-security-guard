@@ -1,0 +1,9 @@
+.ovsg { max-width: 60rem; }
+.ovsg li, .ovsg code { overflow-wrap: anywhere; }
+.ovsg ul { list-style: disc; margin-left: 1.5em; }
+.ovsg label { display: inline-block; margin: 0 0 6px; }
+.ovsg-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.ovsg-state { font-size: 16px; font-weight: 600; }
+.ovsg-state-off { color: #50575e; }
+.ovsg-state-alarm { color: #b32d2e; }
+.ovsg-state-ok { color: #0a7d28; }
